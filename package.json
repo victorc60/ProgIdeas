@@ -1,0 +1,27 @@
+{
+  "name": "prog-bot-github-pr-telegram",
+  "version": "1.0.0",
+  "description": "Telegram bot that uses OpenAI to generate code changes and automatically creates GitHub pull requests.",
+  "main": "src/bot.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/bot.js",
+    "dev": "NODE_ENV=development node src/bot.js"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "github",
+    "pull-request",
+    "openai"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@octokit/rest": "^21.0.0",
+    "axios": "^1.7.0",
+    "dotenv": "^16.4.0",
+    "fs-extra": "^11.2.0",
+    "node-telegram-bot-api": "^0.63.0"
+  }
+}

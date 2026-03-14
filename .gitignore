@@ -1,0 +1,19 @@
+# Секреты — никогда не коммитить
+.env
+.env.local
+.env.*.local
+
+# Зависимости
+node_modules/
+
+# Логи и кэш
+*.log
+.npm
+.cache
+
+# ОС и редакторы
+.DS_Store
+.idea
+.vscode
+*.swp
+*.swo
